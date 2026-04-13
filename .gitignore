@@ -1,0 +1,36 @@
+# Environment / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Output / generated content
+book_build/
+output_audio/
+*.mp3
+*.wav
+*.txt
+!audiobook/examples/sample_chapters/*.txt
+!o4_paragraph_prompt*.txt
+
+# Jupyter
+.ipynb_checkpoints/
